@@ -31193,10 +31193,10 @@ BOL,Bolivia (Plurinational State of),BO07,Santa Cruz,,,,,1,food-security-nutriti
 BOL,Bolivia (Plurinational State of),BO06,Tarija,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 BOL,Bolivia (Plurinational State of),,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 BIH,Bosnia and Herzegovina,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-BWA,Botswana,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 BWA,Botswana,BWA-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-BRA,Brazil,BRA-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+BWA,Botswana,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 BRA,Brazil,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+BRA,Brazil,BRA-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 BFA,Burkina Faso,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 BFA,Burkina Faso,BFA-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 BDI,Burundi,BI2,Bujumbura,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
@@ -31266,11 +31266,11 @@ TCD,Chad,TCD14,OUADDAÏ,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-
 TCD,Chad,TCD15,SALAMAT,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 TCD,Chad,TCD21,SILA,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 TCD,Chad,TCD16,TANDJILÉ,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-TCD,Chad,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 TCD,Chad,TCD-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+TCD,Chad,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 TCD,Chad,TCD17,WADI FIRA,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-CHN,China,CHN-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 CHN,China,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+CHN,China,CHN-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 COL,Colombia,CO11,"Bogotá, D.C.",,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 COL,Colombia,CO68,Santander,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 COL,Colombia,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
@@ -31306,8 +31306,8 @@ CIV,Côte d'Ivoire,CI02,District Autonome De Yamoussoukro,,,,,1,food-security-nu
 CIV,Côte d'Ivoire,CI30,Sud-Comoe,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 CIV,Côte d'Ivoire,CIV-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 CIV,Côte d'Ivoire,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-CUB,Cuba,CUB-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 CUB,Cuba,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+CUB,Cuba,CUB-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 COD,Democratic Republic of the Congo,CD52,Bas-Uele,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 COD,Democratic Republic of the Congo,CD41,Equateur,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 COD,Democratic Republic of the Congo,CD71,Haut-Katanga,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
@@ -31431,8 +31431,8 @@ ETH,Ethiopia,ET13,Harari,,,,,1,food-security-nutrition-poverty,poverty-rate,2026
 ETH,Ethiopia,ET04,Oromia,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 ETH,Ethiopia,ET05,Somali,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 ETH,Ethiopia,ET01,Tigray,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-ETH,Ethiopia,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 ETH,Ethiopia,ETH-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+ETH,Ethiopia,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 FJI,Fiji,FJI-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 FJI,Fiji,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 GAB,Gabon,GA01,Estuaire,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
@@ -31521,8 +31521,8 @@ HTI,Haiti,HT03,North,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-
 HTI,Haiti,HT04,North-East,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 HTI,Haiti,HT09,North-West,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 HTI,Haiti,HT02,South-East,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-HTI,Haiti,HTI-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 HTI,Haiti,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+HTI,Haiti,HTI-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 HND,Honduras,HN01,Atlantida,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 HND,Honduras,HN06,Choluteca,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 HND,Honduras,HN02,Colon,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
@@ -31757,8 +31757,8 @@ MRT,Mauritania,MRT-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty
 MRT,Mauritania,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 MEX,Mexico,MX11,Guanajuato,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 MEX,Mexico,MX25,Sinaloa,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-MEX,Mexico,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 MEX,Mexico,MEX-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+MEX,Mexico,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 MNG,Mongolia,MN62,Ovorkhangai,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 MNG,Mongolia,MN11,Ulaanbaatar,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 MNG,Mongolia,MNG-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
@@ -31887,12 +31887,12 @@ NGA,Nigeria,NG032,Plateau,,,,,1,food-security-nutrition-poverty,poverty-rate,202
 NGA,Nigeria,NG033,Rivers,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 NGA,Nigeria,NG034,Sokoto,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 NGA,Nigeria,NG035,Taraba,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-NGA,Nigeria,NGA-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 NGA,Nigeria,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+NGA,Nigeria,NGA-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 NGA,Nigeria,NG036,Yobe,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 NGA,Nigeria,NG037,Zamfara,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-MKD,North Macedonia,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 MKD,North Macedonia,MKD-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+MKD,North Macedonia,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 PAK,Pakistan,PK2,Balochistan,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 PAK,Pakistan,PK4,Islamabad,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 PAK,Pakistan,PK5,Khyber Pakhtunkhwa,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
@@ -32002,8 +32002,8 @@ SYC,Seychelles,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 0
 SLE,Sierra Leone,SL01,Eastern,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 SLE,Sierra Leone,SL02,Northern,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 SLE,Sierra Leone,SL03,Southern,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-SLE,Sierra Leone,SLE-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 SLE,Sierra Leone,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+SLE,Sierra Leone,SLE-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 SLE,Sierra Leone,SL04,Western,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 ZAF,South Africa,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 LKA,Sri Lanka,LK2,Central,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
@@ -32100,8 +32100,8 @@ VUT,Vanuatu,VU05,Shefa,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-1
 VUT,Vanuatu,VU06,Tafea,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 VUT,Vanuatu,VU01,Torba,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 VUT,Vanuatu,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
-VNM,Viet Nam,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 VNM,Viet Nam,VNM-XXX,UNSPECIFIED,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
+VNM,Viet Nam,,,,,,,0,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 YEM,Yemen,YE12,Abyan,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 YEM,Yemen,YE30,Ad Dali',,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
 YEM,Yemen,YE24,Aden,,,,,1,food-security-nutrition-poverty,poverty-rate,2026-11-23 01:14:00.617584
